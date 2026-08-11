@@ -1,0 +1,34 @@
+# Dependencies / local
+node_modules/
+vendor/
+
+# Env & secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Uploads & runtime
+uploads/*
+!uploads/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Logs / cache
+*.log
+cache/
+tmp/
+
+# Audio leftovers (if any)
+*.mp3
+
+# XAMPP / local noise
+error_log
