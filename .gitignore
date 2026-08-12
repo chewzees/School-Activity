@@ -1,6 +1,10 @@
 # Dependencies / local
 node_modules/
 vendor/
+package.json
+package-lock.json
+tools-screenshots/node_modules/
+tools-screenshots/package-lock.json
 
 # Env & secrets
 .env
